@@ -190,3 +190,7 @@ export default {
 This template sets up a React project with Vite, ESLint, Tailwind CSS, and Redux Toolkit for state management. With this setup, you can quickly start building modern, scalable web applications. Feel free to customize it further according to your project requirements!
 
 ---
+=======
+# Note-Saver-App
+We can cretae,edit,delete,update Notes
+>>>>>>> 9ea6ffaf33982f935b34c819a6c39470a2d1f2d0
